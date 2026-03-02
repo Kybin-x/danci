@@ -1,0 +1,101 @@
+/* 基础重置与全局样式 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+h2 { color: #2c3e50; margin-bottom: 20px; }
+
+/* 导航栏样式 */
+.nav-bar {
+    width: 100%;
+    background-color: #34495e;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.tab-btn {
+    padding: 10px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2c3e50;
+    color: #ecf0f1;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.tab-btn:hover { background-color: #3498db; }
+.tab-btn.active { background-color: #3498db; color: white; font-weight: bold;}
+
+/* 模块切换控制 */
+.mode-section { display: none; flex-direction: column; align-items: center; width: 100%; }
+.mode-section.active { display: flex; }
+
+/* 通用按钮样式 */
+.action-btn {
+    padding: 12px 25px; font-size: 16px; border: none; border-radius: 8px;
+    background-color: #3498db; color: white; cursor: pointer; transition: background 0.3s;
+}
+.action-btn:hover { background-color: #2980b9; }
+
+/* --- 模式一：翻转卡片样式 --- */
+.card-container { perspective: 1000px; width: 350px; height: 220px; margin-bottom: 30px; cursor: pointer; }
+.card { width: 100%; height: 100%; transition: transform 0.6s; transform-style: preserve-3d; position: relative; }
+.card.is-flipped { transform: rotateY(180deg); }
+.card-face { 
+    width: 100%; height: 100%; position: absolute; backface-visibility: hidden; 
+    display: flex; flex-direction: column; align-items: center; justify-content: center; 
+    border-radius: 15px; box-shadow: 0 6px 12px rgba(0,0,0,0.1); padding: 20px; box-sizing: border-box; text-align: center; 
+}
+.card-front { background-color: #fff; color: #2c3e50; }
+.card-back { background-color: #e74c3c; color: #fff; transform: rotateY(180deg); }
+.word { font-size: 36px; font-weight: bold; margin-bottom: 10px; }
+.phonetic { font-size: 18px; color: #7f8c8d; }
+.card-back .word { font-size: 26px; color: #f1c40f; margin-bottom: 15px; }
+.meaning { font-size: 20px; line-height: 1.5; }
+.hint { margin-top: 20px; font-size: 13px; color: #bdc3c7; }
+.controls { display: flex; gap: 20px; }
+.controls button { padding: 10px 20px; border: none; border-radius: 8px; background-color: #95a5a6; color: white; cursor: pointer; }
+.controls button:hover { background-color: #7f8c8d; }
+.progress { margin-top: 15px; color: #7f8c8d; font-size: 14px; }
+
+/* --- 模式二：单项选择样式 --- */
+.quiz-container { background: white; padding: 30px; border-radius: 12px; box-shadow: 0 5px 15px rgba(0,0,0,0.05); width: 400px; text-align: center; }
+.score-board { margin-bottom: 20px; font-size: 18px; color: #34495e; font-weight: bold;}
+.question-word { font-size: 36px; color: #2c3e50; font-weight: bold; margin-bottom: 5px; }
+.question-phonetic { font-size: 16px; color: #95a5a6; margin-bottom: 20px; }
+.options { display: flex; flex-direction: column; gap: 12px; margin-bottom: 20px;}
+.option-btn { 
+    padding: 12px; font-size: 16px; border: 2px solid #ecf0f1; background-color: white; 
+    border-radius: 8px; cursor: pointer; transition: all 0.2s; text-align: left; 
+}
+.option-btn:hover:not(:disabled) { border-color: #3498db; background-color: #f0f8ff; }
+.option-btn.correct { background-color: #2ecc71; color: white; border-color: #2ecc71; }
+.option-btn.wrong { background-color: #e74c3c; color: white; border-color: #e74c3c; }
+.next-btn { width: 100%; display: none; background-color: #2c3e50;}
+
+/* --- 模式三：拼写默写样式 --- */
+.dictation-container { background: white; padding: 40px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); width: 450px; text-align: center; }
+.meaning-display { font-size: 22px; color: #34495e; font-weight: bold; margin-bottom: 30px; line-height: 1.4; min-height: 60px;}
+.input-box { 
+    width: 100%; padding: 15px; font-size: 22px; text-align: center; border: 2px solid #bdc3c7; 
+    border-radius: 8px; box-sizing: border-box; outline: none; margin-bottom: 20px; transition: border-color 0.3s; 
+}
+.input-box:focus { border-color: #9b59b6; }
+.check-btn { background-color: #9b59b6; width: 100%;}
+.check-btn:hover { background-color: #8e44ad; }
+.feedback { margin-top: 20px; font-size: 18px; font-weight: bold; min-height: 25px; }
+.correct-text { color: #27ae60; }
+.wrong-text { color: #c0392b; }
+.answer-text { color: #2980b9; margin-top: 10px; font-size: 18px; display: none;}

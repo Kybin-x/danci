@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>考研核心词汇学习系统</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 顶部导航栏 -->
+    <nav class="nav-bar">
+        <button class="tab-btn active" onclick="switchMode('flashcard', this)">翻转记忆</button>
+        <button class="tab-btn" onclick="switchMode('quiz', this)">单项选择</button>
+        <button class="tab-btn" onclick="switchMode('dictation', this)">拼写默写</button>
+    </nav>
+
+    <main id="app-content">
+        <!-- 模式一：翻转记忆卡片 -->
+        <section id="flashcard-section" class="mode-section active">
+            <h2>翻转记忆卡</h2>
+            <div class="card-container" onclick="flipCard()">
+                <div class="card" id="flashcard">
+                    <div class="card-face card-front">
+                        <div class="word" id="word-en"></div>
+                        <div class="phonetic" id="word-phonetic"></div>
+                        <div class="hint">点击卡片查看释义</div>
+                    </div>
+                    <div class="card-face card-back">
+                        <div class="word" id="word-en-back"></div>
+                        <div class="meaning" id="word-zh"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="controls">
+                <button onclick="prevWord()">上一词</button>
+                <button onclick="nextWord()">下一词</button>
+            </div>
+            <div class="progress" id="progress-text"></div>
+        </section>
+
+        <!-- 模式二：单项选择测试 -->
+        <section id="quiz-section" class="mode-section">
+            <h2>词义选择测试</h2>
+            <div class="quiz-container">
+                <div class="score-board">当前得分: <span id="score">0</span></div>
+                <div class="question-word" id="q-word"></div>
+                <div class="question-phonetic" id="q-phonetic"></div>
+                <div class="options" id="options-container"></div>
+                <button class="action-btn next-btn" id="next-q-btn" onclick="loadQuestion()">下一题</button>
+            </div>
+        </section>
+
+        <!-- 模式三：拼写默写 -->
+        <section id="dictation-section" class="mode-section">
+            <h2>根据中文拼写单词</h2>
+            <div class="dictation-container">
+                <div class="meaning-display" id="target-meaning"></div>
+                <input type="text" class="input-box" id="word-input" placeholder="请在此拼写英文单词..." autocomplete="off" onkeypress="handleEnter(event)">
+                <button class="action-btn check-btn" onclick="checkSpelling()">提交核对</button>
+                <div class="feedback" id="feedback-msg"></div>
+                <div class="answer-text" id="correct-answer"></div>
+                <button class="action-btn next-btn" id="next-d-btn" style="display:none; margin-top: 15px;" onclick="initDictation()">下一词</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

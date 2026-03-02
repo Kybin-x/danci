@@ -225,8 +225,6 @@ const wordList = [
     { word: "craft", phonetic: "/kræft/", meaning: "v.精心制作 n.手艺、工艺" },
     { word: "crash", phonetic: "/kræf/", meaning: "v/n.撞击、坠落、崩溃" },
     { word: "credit", phonetic: "/'kredit/", meaning: "v.信任、认可 n.学分" },
-  / --- 请保留之前 A、B、C 开头的单词 ---
-    
     { word: "creep", phonetic: "/krip/", meaning: "v.爬行、悄然而至" },
     { word: "crisis", phonetic: "/'kraısıs/", meaning: "n.危机、关键时刻" },
     { word: "critical", phonetic: "/'krıtıkl/", meaning: "adj.批判(性)的、关键的、临界的" },
@@ -240,8 +238,6 @@ const wordList = [
     { word: "current", phonetic: "/'kar(ə)nt/", meaning: "adj.当前的、流行的" },
     { word: "curriculum", phonetic: "/kə'rıkjələm/", meaning: "n.(学校等的)全部课程" },
     { word: "cursory", phonetic: "/'kə:səri/", meaning: "adj.粗略的、草率的、匆忙的" },
-    
-    // --- 字母 D 开头 ---
     { word: "dampen", phonetic: "/'dæmpən/", meaning: "v.使沮丧" },
     { word: "dawn", phonetic: "/don/", meaning: "v.破晓、出现 n.黎明、开端" },
     { word: "dearth", phonetic: "/də:θ/", meaning: "n.缺乏、不足" },
@@ -319,9 +315,7 @@ const wordList = [
     { word: "duplication", phonetic: "/,djuplı'kesən/", meaning: "n.重复、复制、副本" },
     { word: "durable", phonetic: "/'durəbl/", meaning: "adj.持续的、持久的、耐用的" },
     { word: "dynamic", phonetic: "/dar'næmık/", meaning: "adj.动力(学)的、动态的 n.动力" },
-    
-    // --- 字母 E 开头 (部分) ---
-    { word: "economic", phonetic: "/ikə'namık/", meaning: "adj.经济(学)的" },
+     { word: "economic", phonetic: "/ikə'namık/", meaning: "adj.经济(学)的" },
     { word: "effective", phonetic: "/r'fektiv/", meaning: "adj.有效的" },
     { word: "efficient", phonetic: "/r'fifnt/", meaning: "adj.有效率的" },
     { word: "effort", phonetic: "/'efǝrt/", meaning: "n.努力、尝试" },
@@ -341,7 +335,6 @@ const wordList = [
     { word: "emotional", phonetic: "/r'mofənl/", meaning: "adj.情绪的、情感的" },
     { word: "emphasize", phonetic: "/'emfəsaız/", meaning: "v.强调、重视" },
     { word: "empower", phonetic: "/im'pavo/", meaning: "v.授权、允许" },
-      // --- 字母 E 继续 ---
     { word: "encode", phonetic: "/in'kod/", meaning: "v.编码" },
     { word: "encounter", phonetic: "/in'kauntə/", meaning: "v/n.遭遇、对抗" },
     { word: "endeavor", phonetic: "/in'devə-/", meaning: "v/n.努力、尝试" },
@@ -390,8 +383,6 @@ const wordList = [
     { word: "extinguish", phonetic: "/ık'stingwi∫/", meaning: "v.使熄灭、使破灭" },
     { word: "extract", phonetic: "/'ekstrækt/", meaning: "v.提炼、提取、取出、拔出" },
     { word: "extraordinarily", phonetic: "/ık'strədın(ə)rəlı/", meaning: "adv.极度地" },
-
-    // --- 字母 F 开头 ---
     { word: "fabric", phonetic: "/'fæbrık/", meaning: "n.织物、结构" },
     { word: "facilitate", phonetic: "/fə'sılə'tet/", meaning: "v.促进、有助于" },
     { word: "fade", phonetic: "/fed/", meaning: "v.褪色、变弱、逐渐消失" },
@@ -421,8 +412,6 @@ const wordList = [
     { word: "function", phonetic: "/'fʌŋksən/", meaning: "v.运行、起作用 n.功能" },
     { word: "fund", phonetic: "/fand/", meaning: "v.投资、资助 n.资金、基金" },
     { word: "fuse", phonetic: "/fjuz/", meaning: "v.融入、融合" },
-
-    // --- 字母 G 开头 ---
     { word: "garment", phonetic: "/'garmənt/", meaning: "n.衣服、服装" },
     { word: "generate", phonetic: "/'dzenǝret/", meaning: "v.产生、引起" },
     { word: "generous", phonetic: "/'dzenǝrǝs/", meaning: "adj.慷慨的、大方的、大量的" },
@@ -438,9 +427,7 @@ const wordList = [
     { word: "guarantee", phonetic: "/,gærǝn'ti/", meaning: "v/n.保证、担保" },
     { word: "guidance", phonetic: "/'gaıdns/", meaning: "n.指导、引导" },
     { word: "guilty", phonetic: "/'gilti/", meaning: "adj.内疚的、有罪的" },
-
-    // --- 字母 H 开头 ---
-    { word: "handicap", phonetic: "/'hændı,kæp/", meaning: "v.妨碍、使残疾" },
+{ word: "handicap", phonetic: "/'hændı,kæp/", meaning: "v.妨碍、使残疾" },
     { word: "harassment", phonetic: "/hə'ræsmənt/", meaning: "n.骚扰、困扰" },
     { word: "hardware", phonetic: "/'hard, wer/", meaning: "n.硬件、五金器具" },
     { word: "harmony", phonetic: "/'harməni/", meaning: "n.和谐、融洽" },
@@ -454,9 +441,7 @@ const wordList = [
     { word: "hostile", phonetic: "/'hastl/", meaning: "adj.敌对的、不友善的" },
     { word: "household", phonetic: "/'haushold/", meaning: "n.家庭、一家人" },
     { word: "hypothesis", phonetic: "/har'paθasis/", meaning: "n.假设、假说" },
-
-    // --- 字母 I 开头 (部分) ---
-    { word: "identical", phonetic: "/ar'dentıkl/", meaning: "adj.相同的、同一的" },
+{ word: "identical", phonetic: "/ar'dentıkl/", meaning: "adj.相同的、同一的" },
     { word: "identify", phonetic: "/ar'dentifar/", meaning: "v.识别、认出" },
     { word: "ideology", phonetic: "/,aıdı'alǝdzı/", meaning: "n.意识形态、思想体系" },
     { word: "ignorance", phonetic: "/'ıgnərəns/", meaning: "n.无知、愚昧" },
@@ -481,8 +466,7 @@ const wordList = [
     { word: "incomplete", phonetic: "/'ınkəm'plit/", meaning: "adj.不完整的、不充分的" },
     { word: "independent", phonetic: "/'ındı'pendənt/", meaning: "adj.独立的、自主的" },
     { word: "indicate", phonetic: "/'ındıket/", meaning: "v.指出、表明" },
-      // --- 字母 I 剩余部分 ---
-    { word: "instruct", phonetic: "/in'strakt/", meaning: "v.指导、命令" },
+{ word: "instruct", phonetic: "/in'strakt/", meaning: "v.指导、命令" },
     { word: "insure", phonetic: "/in'for/", meaning: "v.确保、保障" },
     { word: "intangible", phonetic: "/ın'tændzəbl/", meaning: "adj.无形的、触摸不到的" },
     { word: "integrity", phonetic: "/ım'tegrəti/", meaning: "n.完整、诚信、正直" },
@@ -506,15 +490,11 @@ const wordList = [
     { word: "ironic", phonetic: "/ar'ranık/", meaning: "adj.讽刺的" },
     { word: "isolate", phonetic: "/'arslet/", meaning: "v.(使)孤立、(使)免于" },
     { word: "issue", phonetic: "/'ifu/", meaning: "v.发布、发行 n.问题、发行物" },
-
-    // --- 字母 J 开头 ---
-    { word: "joint", phonetic: "/dzəınt/", meaning: "adj.联合的、共同的" },
+ { word: "joint", phonetic: "/dzəınt/", meaning: "adj.联合的、共同的" },
     { word: "journal", phonetic: "/'d33-nl/", meaning: "n.日报、杂志、期刊" },
     { word: "jury", phonetic: "/'dzuri/", meaning: "n.陪审团、评委会" },
     { word: "justice", phonetic: "/'dZASTIS/", meaning: "n.法官、公正" },
-
-    // --- 字母 L 开头 ---
-    { word: "lag", phonetic: "/læg/", meaning: "v/n.落后、滞后" },
+{ word: "lag", phonetic: "/læg/", meaning: "v/n.落后、滞后" },
     { word: "lame", phonetic: "/lem/", meaning: "adj.瘸的、蹩脚的" },
     { word: "launch", phonetic: "/lontſ/", meaning: "v.发起、推出(新产品)" },
     { word: "leakage", phonetic: "/'likıd3/", meaning: "n.泄露" },
@@ -530,9 +510,7 @@ const wordList = [
     { word: "locate", phonetic: "/'lo ket/", meaning: "v.定位、位于" },
     { word: "lure", phonetic: "/lor/", meaning: "v/n.引诱、诱惑" },
     { word: "luxury", phonetic: "/'lakfəri/", meaning: "adj.奢侈的 n.奢侈(品)" },
-
-    // --- 字母 M 开头 ---
-    { word: "magnify", phonetic: "/'mægnifar/", meaning: "v.放大、扩大" },
+{ word: "magnify", phonetic: "/'mægnifar/", meaning: "v.放大、扩大" },
     { word: "maintain", phonetic: "/men'ten/", meaning: "v.保持、坚持认为" },
     { word: "majestic", phonetic: "/mə'dzɛstık/", meaning: "adj.宏伟的、壮观的、华丽的" },
     { word: "major", phonetic: "/'medzǝ/", meaning: "adj.主要的、重要的" },
@@ -552,9 +530,7 @@ const wordList = [
     { word: "motivate", phonetic: "/'motǝ'vet/", meaning: "v.激发、驱使" },
     { word: "multiply", phonetic: "/'maltıplar/", meaning: "v.乘、大大增加" },
     { word: "mutually", phonetic: "/'mjutſuǝl/", meaning: "adv.相互地、共同地" },
-
-    // --- 字母 N 开头 ---
-    { word: "nasty", phonetic: "/'næsti/", meaning: "adj.肮脏的、令人厌恶的、严重的" },
+{ word: "nasty", phonetic: "/'næsti/", meaning: "adj.肮脏的、令人厌恶的、严重的" },
     { word: "native", phonetic: "/'netiv/", meaning: "adj.天生的、天然的、本国的、本地的" },
     { word: "negative", phonetic: "/'negǝtiv/", meaning: "adj.负面的、否定的" },
     { word: "neglect", phonetic: "/nı'glɛkt/", meaning: "v.疏忽、忽视" },
@@ -566,9 +542,7 @@ const wordList = [
     { word: "noteworthy", phonetic: "/'notwði/", meaning: "adj.值得注意的、显著的" },
     { word: "novel", phonetic: "/'na:vl/", meaning: "adj.新的、新颖的 n.小说" },
     { word: "nurture", phonetic: "/'ns tsə/", meaning: "v/n.培养、培育、养育" },
-
-    // --- 字母 O 开头 ---
-    { word: "object", phonetic: "/'abdzekt/", meaning: "v.反对、拒绝 n.物体、对象、目标" },
+{ word: "object", phonetic: "/'abdzekt/", meaning: "v.反对、拒绝 n.物体、对象、目标" },
     { word: "oblige", phonetic: "/ə'blaıdz/", meaning: "v.强制、强迫" },
     { word: "obscure", phonetic: "/əb'skjur/", meaning: "adj.模糊的、不清楚的" },
     { word: "obsess", phonetic: "/əb'ses/", meaning: "v.使着迷" },
@@ -588,9 +562,7 @@ const wordList = [
     { word: "overshadow", phonetic: "/'ovo'ſædo/", meaning: "v.给......蒙上阴影、遮盖" },
     { word: "overturn", phonetic: "/'ovətən/", meaning: "v/n.推翻、打翻、翻倒" },
     { word: "overwhelming", phonetic: "/,ovǝ'welmin/", meaning: "adj.压倒性的、绝大部分的" },
-
-    // --- 字母 P 开头 (部分) ---
-    { word: "panel", phonetic: "/'pænl/", meaning: "n.专家组、仪表盘" },
+{ word: "panel", phonetic: "/'pænl/", meaning: "n.专家组、仪表盘" },
     { word: "panic", phonetic: "/'pænık/", meaning: "adj.恐慌的 n.恐慌" },
     { word: "paradox", phonetic: "/'pærədaks/", meaning: "n.悖论、矛盾" },
     { word: "parallel", phonetic: "/'pærəlɛl/", meaning: "adj.平行的、类似的 n.平行线、类似的事情" },
@@ -600,8 +572,7 @@ const wordList = [
     { word: "passionate", phonetic: "/'pæsənət/", meaning: "adj.热情的、易怒的" },
     { word: "patent", phonetic: "/'pætnt/", meaning: "v.授予/取得专利 n.专利" },
     { word: "peak", phonetic: "/pik/", meaning: "n.顶峰" },
-      // --- 字母 P 剩余部分 ---
-    { word: "peer", phonetic: "/pır/", meaning: "v.凝视、盯着 n.同辈、同行" },
+ { word: "peer", phonetic: "/pır/", meaning: "v.凝视、盯着 n.同辈、同行" },
     { word: "penalty", phonetic: "/'penəlti/", meaning: "n.处罚、惩罚" },
     { word: "pension", phonetic: "/'pensən/", meaning: "n.津贴、退休金" },
     { word: "perceive", phonetic: "/pə 'siv/", meaning: "v.感知、察觉" },
@@ -795,9 +766,7 @@ const wordList = [
     { word: "switch", phonetic: "/swɪtʃ/", meaning: "v.转移、转换 n.开关" },
     { word: "symbolic", phonetic: "/sɪm'bɑlɪk/", meaning: "adj.象征的、符号的" },
     { word: "sympathy", phonetic: "/'sɪmpəθi/", meaning: "n.同情" },
-
-    // --- 字母 T 开头 ---
-    { word: "temper", phonetic: "/'tɛmpɚ/", meaning: "v.调和、控制 n.脾气、性情" },
+ { word: "temper", phonetic: "/'tɛmpɚ/", meaning: "v.调和、控制 n.脾气、性情" },
     { word: "temporary", phonetic: "/'tɛmpərɛri/", meaning: "adj.暂时的、临时的" },
     { word: "tempt", phonetic: "/tɛmpt/", meaning: "v.引诱、诱使、吸引" },
     { word: "terminal", phonetic: "/'tɜrmɪnl/", meaning: "adj.终点的、晚期的 n.终端(机)" },
@@ -823,9 +792,7 @@ const wordList = [
     { word: "trigger", phonetic: "/'trɪgɚ/", meaning: "v.触发、引起 n.扳机" },
     { word: "trivial", phonetic: "/'trɪviəl/", meaning: "adj.琐碎的、微不足道的" },
     { word: "turbulent", phonetic: "/'tɜrbjələnt/", meaning: "adj.动荡的、混乱的" },
-
-    // --- 字母 U 开头 ---
-    { word: "ultimate", phonetic: "/'ʌltəmət/", meaning: "adj.最终的、极点的" },
+{ word: "ultimate", phonetic: "/'ʌltəmət/", meaning: "adj.最终的、极点的" },
     { word: "unanimous", phonetic: "/ju'nænəməs/", meaning: "adj.全体一致的、一致同意的" },
     { word: "unbiased", phonetic: "/ʌn'baɪəst/", meaning: "adj.公正的、无偏见的" },
     { word: "uncover", phonetic: "/ʌn'kʌvɚ/", meaning: "v.揭露、发现" },
@@ -839,9 +806,7 @@ const wordList = [
     { word: "urban", phonetic: "/'ɜrbən/", meaning: "adj.城市的" },
     { word: "urge", phonetic: "/ɜrdʒ/", meaning: "v.推动、驱使 n.欲望、要求" },
     { word: "utility", phonetic: "/ju'tɪləti/", meaning: "n.功用、效用" },
-
-    // --- 字母 V, W, Y, Z 开头 ---
-    { word: "vacuum", phonetic: "/'vækjʊəm/", meaning: "v.(用吸尘器)清扫 n.真空" },
+ { word: "vacuum", phonetic: "/'vækjʊəm/", meaning: "v.(用吸尘器)清扫 n.真空" },
     { word: "vague", phonetic: "/veg/", meaning: "adj.模糊的、含糊的" },
     { word: "vain", phonetic: "/ven/", meaning: "adj.自负的、徒劳的" },
     { word: "valid", phonetic: "/'vælɪd/", meaning: "adj.有效的、正当的" },
